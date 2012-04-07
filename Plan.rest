@@ -1,0 +1,70 @@
+Here's a possible plan:
+
+- Create a github repo from svn. **Done**
+
+- Create a new branch from 1.4.4. **Done: master**
+
+- Get tests passing under Python 2.6.
+
+  (That's probably the last version the 1.4 tests passed for.)
+
+- Remove support for multiple Python interpreters in a single
+  buildout.
+
+- Remove setuptools support (just use distribute).
+
+- Think of ways to simplify the code, or more importantly, the tests.
+
+  Maybe provide some test infrastructure to make setup and assertions
+  easier.
+
+At this point, I think it should be easier for people to contribute.
+
+Then:
+
+- Merge reinout-scripts :)
+
+- Change some defaults (always unzip, prefer final, etc.)
+
+- Decide if we're **really** going to rename it.
+
+- Decide what to do about zc.recipe.egg
+
+  I'm somewhat inclined to build it in and release a new version as a
+  shim and after arranging that zc.buildout 1.5 doesn't use it.
+
+- Release buildout 0.1 (not zc.buildout).
+
+- Port to 2&3 (one codebase as was done for the 2 branch).
+
+- Release.
+
+- Cherry pick changes since 1.4.4.
+
+  This would, of course, include better interaction with system
+  Pythons including:
+
+  - Simple isolation from site customization (ala -S),
+
+  - Better behavior when not isolated (recognize and don't override
+    system-installed projects),
+
+  - Better failure. When not isolated and something goes wrong give
+    better error messages.
+
+  - Work with virtualenv.
+
+  This needs to be done more simply than what was done in
+  1.5. (Again, FTR I appreciate the huge effort that went into 1.5.)
+  I have some ideas for this.
+
+  Releasing along the way.
+
+- New hotness (and releases)!
+
+- Somewhere along the line, when we think we aren't going to break
+  things for a while, release 1.0.
+
+Later
+
+- Port to d2/p.
