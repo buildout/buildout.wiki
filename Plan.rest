@@ -8,7 +8,9 @@ Here's a possible plan:
 
   (That's probably the last version the 1.4 tests passed for.)
 
-- Fix many windows failures **whimper**
+- Fix many windows failures **Done**
+
+  That was easier than expected.
 
 - Switch to subprocess for subprocess calls (rather than os.spawnXXX).
   This should allow us to get rid of the safe_arg calls all over the
