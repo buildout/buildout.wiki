@@ -8,6 +8,13 @@ Here's a possible plan:
 
   (That's probably the last version the 1.4 tests passed for.)
 
+- Fix many windows failures **whimper**
+
+- Switch to subprocess for subprocess calls (rather than os.spawnXXX).
+  This should allow us to get rid of the safe_arg calls all over the
+  place.  This needs to be tested on windows, thus the need to get
+  windows tests in shape.
+
 - Remove support for multiple Python interpreters in a single
   buildout.
 
