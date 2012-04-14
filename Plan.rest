@@ -12,7 +12,8 @@ Here's a possible plan:
 
   That was easier than expected.
 
-- Switch to subprocess for subprocess calls (rather than os.spawnXXX).
+- Switch to subprocess for subprocess calls (rather than os.spawnXXX). **Done**
+
   This should allow us to get rid of the safe_arg calls all over the
   place.  This needs to be tested on windows, thus the need to get
   windows tests in shape.
