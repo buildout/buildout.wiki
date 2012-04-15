@@ -19,7 +19,7 @@ Here's a possible plan:
   windows tests in shape.
 
 - Remove support for multiple Python interpreters in a single
-  buildout.
+  buildout. **Done**
 
 - Remove setuptools support (just use distribute).
 
