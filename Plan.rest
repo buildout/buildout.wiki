@@ -21,22 +21,43 @@ Here's a possible plan:
 - Remove support for multiple Python interpreters in a single
   buildout. **Done**
 
-- Remove setuptools support (just use distribute).
+- Remove setuptools support (just use distribute). **Done**
 
 - Think of ways to simplify the code, or more importantly, the tests.
 
   Maybe provide some test infrastructure to make setup and assertions
   easier.
 
+  **Punt for now**
+
 At this point, I think it should be easier for people to contribute.
 
 Then:
 
-- Merge reinout-scripts :)
+- Merge reinout-scripts :) **Done**
 
 - Change some defaults (always unzip, prefer final, etc.)
 
+  - unzip, removed the option altogether, since distribute doesn't pay attention to the zip safe flag.
+    **Done**
+
+- Cherry pick changes since 1.4.4.
+
+  This would, of course, include better interaction with system
+  Pythons including:
+
+  - Simple isolation from site customization (ala -S),
+
+    **Pull request submitted.**
+
+  - Better failure. When not isolated and something goes wrong give
+    better error messages.
+
+  - Work with virtualenv. (Test this manually.)
+
 - Decide if we're **really** going to rename it.
+
+  I'm leaning against this.
 
 - Decide what to do about zc.recipe.egg
 
@@ -48,27 +69,6 @@ Then:
 - Port to 2&3 (one codebase as was done for the 2 branch).
 
 - Release.
-
-- Cherry pick changes since 1.4.4.
-
-  This would, of course, include better interaction with system
-  Pythons including:
-
-  - Simple isolation from site customization (ala -S),
-
-  - Better behavior when not isolated (recognize and don't override
-    system-installed projects),
-
-  - Better failure. When not isolated and something goes wrong give
-    better error messages.
-
-  - Work with virtualenv.
-
-  This needs to be done more simply than what was done in
-  1.5. (Again, FTR I appreciate the huge effort that went into 1.5.)
-  I have some ideas for this.
-
-  Releasing along the way.
 
 - New hotness (and releases)!
 
