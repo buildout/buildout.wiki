@@ -1,3 +1,0 @@
-Welcome to the buildout wiki!
-
-See the `Plan <wiki/Plan>`_
