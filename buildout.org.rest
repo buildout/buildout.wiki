@@ -1,5 +1,0 @@
-The buildout.org DNS is managed by gocept.  Ask Christian for help if a change is needed. :)
-
-The machine that servers www (and redirects to www on the root domain) is accessible via SSH at hetzner03.zopefoundation.org. Jim's keys are there under the account "Jim".  Jens also has access.
-
-The website is currently updates only every 6 hours.
